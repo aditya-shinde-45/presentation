@@ -1,0 +1,22 @@
+// Custom slide components for extraordinary presentation
+export { Slide01Cover } from './Slide01Cover';
+export { Slide02Problem } from './Slide02Problem';
+export { Slide03Solution } from './Slide03Solution';
+export { Slide04ProductFlow } from './Slide04ProductFlow';
+export { Slide05BorrowerJourney } from './Slide05BorrowerJourney';
+export { Slide06DocumentAI } from './Slide06DocumentAI';
+export { Slide07DataCapture } from './Slide07DataCapture';
+export { Slide08DataProcessing } from './Slide08DataProcessing';
+export { Slide09FeatureExtraction } from './Slide09FeatureExtraction';
+export { Slide10AIEngine } from './Slide10AIEngine';
+export { Slide11RiskOutput } from './Slide11RiskOutput';
+export { Slide12LoanAppraisal } from './Slide12LoanAppraisal';
+export { Slide13Dashboard } from './Slide13Dashboard';
+export { Slide14Lifecycle } from './Slide14Lifecycle';
+export { Slide15DocumentAIImpact } from './Slide15DocumentAIImpact';
+export { Slide16Security } from './Slide16Security';
+export { Slide17ResponsibleAI } from './Slide17ResponsibleAI';
+export { Slide18Architecture } from './Slide18Architecture';
+export { Slide19Differentiators } from './Slide19Differentiators';
+export { Slide20Summary } from './Slide20Summary';
+export { Slide21Closing } from './Slide21Closing';
